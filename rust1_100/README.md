@@ -10,9 +10,10 @@ fn infallible_unwrap<T>(res: Result<T, !>) -> T {
 ```
 - https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/
 
-# Rust 1.100: Why Did the Never Type Take 10 Years?
-- @m.ebrahimi12
-  - https://youtu.be/mvah0HwIRAE?si=ZPwwxWjDQA4IowT8
+# 해외 유튜브 영상 모음
+- [Rust Release Changelog - 1.100 @RustVideos 외 2명](https://youtu.be/fP2FiYfyzlk)
+
+- [Rust 1.100: Why Did the Never Type Take 10 Years? @m.ebrahimi12](https://youtu.be/mvah0HwIRAE?si=ZPwwxWjDQA4IowT8)
 
 # Rust Trends Issue 87 - Rust 1.100 Ships the Never Type
 - Edition 87 · 2026-11-14
